@@ -1,0 +1,33 @@
+return {
+  {
+    "nvim-treesitter/nvim-treesitter",
+    build = ":TSUpdate",
+    opts = {
+      highlight = { enable = true },
+      indent = { enable = true },
+      autotag = { enable = true },
+      ensure_installed = {
+        "python",
+        "typescript",
+        "javascript",
+        "java",
+        "c",
+        "cpp",
+        "php",
+        "toml",
+        "yaml",
+	"tsx",
+        "git_config",
+        "git_rebase",
+        "gitattributes",
+        "gitcommit",
+	"query",
+        "gitignore",
+        "html",
+        "css",
+        "json",
+        "lua",
+      },
+    },
+  },
+}
